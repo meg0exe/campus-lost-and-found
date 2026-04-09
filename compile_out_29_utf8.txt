@@ -1,0 +1,79 @@
+﻿To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources
+> Task :app:kspDebugKotlin
+
+> Task :app:compileDebugKotlin FAILED
+.\gradlew.bat : e: file:///C:/Users/megha/Projects/CampusLostFoundKotli
+n/app/src/main/java/com/campuslostandfound/ui/screens/search/SearchScre
+en.kt:24:19 Cannot infer type for this parameter. Please specify it 
+explicitly.
+At line:1 char:31
++ ... undKotlin ; .\gradlew.bat :app:compileDebugKotlin --no-daemon > 
+compi ...
++                 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (e: file:///C:/U...     it 
+explicitly.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src/main/j
+ava/com/campuslostandfound/ui/screens/search/SearchScreen.kt:24:35 
+Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src/main/j
+ava/com/campuslostandfound/ui/screens/search/SearchScreen.kt:24:47 
+Expression 'filteredItems' of type 'kotlinx.coroutines.flow.StateFlow<k
+otlin.collections.List<com.campuslostandfound.data.model.Item>>' 
+cannot be invoked as a function. Function 'invoke()' is not found.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src/main/j
+ava/com/campuslostandfound/ui/screens/search/SearchScreen.kt:50:33 
+Argument type mismatch: actual type is 'kotlin.Int', but 
+'com.campuslostandfound.data.model.Item' was expected.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src/main/j
+ava/com/campuslostandfound/ui/screens/search/SearchScreen.kt:50:68 
+Unresolved reference 'id'.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src/main/j
+ava/com/campuslostandfound/ui/screens/search/SearchScreen.kt:52:25 
+Overload resolution ambiguity between candidates:
+fun <T> Array<out T>.isEmpty(): Boolean
+fun BooleanArray.isEmpty(): Boolean
+fun ByteArray.isEmpty(): Boolean
+fun CharArray.isEmpty(): Boolean
+fun DoubleArray.isEmpty(): Boolean
+fun FloatArray.isEmpty(): Boolean
+fun IntArray.isEmpty(): Boolean
+fun LongArray.isEmpty(): Boolean
+fun ShortArray.isEmpty(): Boolean
+fun CharSequence.isEmpty(): Boolean
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunne
+r.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 36s
+15 actionable tasks: 6 executed, 9 up-to-date

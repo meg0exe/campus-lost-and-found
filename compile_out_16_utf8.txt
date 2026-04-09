@@ -1,0 +1,249 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources
+> Task :app:kspDebugKotlin
+
+> Task :app:compileDebugKotlin FAILED
+.\gradlew.bat : e: file:///C:/Users/megha/Projects/CampusLostFou
+ndKotlin/app/src/main/java/com/campuslostandfound/ui/components/
+ItemCard.kt:46:28 Only safe (?.) or non-null asserted (!!.) 
+calls are allowed on a nullable receiver of type 
+'kotlin.collections.List<kotlin.String>?'.
+At line:1 char:31
++ ... undKotlin ; .\gradlew.bat :app:compileDebugKotlin 
+--no-daemon > compi ...
++                 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (e: file:///C:/U... 
+   tlin.String>?'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/components/ItemCard.kt:48:4
+0 Only safe (?.) or non-null asserted (!!.) calls are allowed 
+on a nullable receiver of type 
+'kotlin.collections.List<kotlin.String>?'.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/components/ItemCard.kt:78:2
+1 None of the following candidates is applicable:
+fun Text(text: AnnotatedString, modifier: Modifier = ..., 
+color: Color = ..., fontSize: TextUnit = ..., fontStyle: 
+FontStyle? = ..., fontWeight: FontWeight? = ..., fontFamily: 
+FontFamily? = ..., letterSpacing: TextUnit = ..., 
+textDecoration: TextDecoration? = ..., textAlign: TextAlign? = 
+..., lineHeight: TextUnit = ..., overflow: TextOverflow = ..., 
+softWrap: Boolean = ..., maxLines: Int = ..., minLines: Int = 
+..., inlineContent: Map<String, InlineTextContent> = ..., 
+onTextLayout: (TextLayoutResult) -> Unit = ..., style: 
+TextStyle = ...): Unit
+fun Text(text: String, modifier: Modifier = ..., color: Color = 
+..., fontSize: TextUnit = ..., fontStyle: FontStyle? = ..., 
+fontWeight: FontWeight? = ..., fontFamily: FontFamily? = ..., 
+letterSpacing: TextUnit = ..., textDecoration: TextDecoration? 
+= ..., textAlign: TextAlign? = ..., lineHeight: TextUnit = ..., 
+overflow: TextOverflow = ..., softWrap: Boolean = ..., 
+maxLines: Int = ..., minLines: Int = ..., onTextLayout: 
+((TextLayoutResult) -> Unit)? = ..., style: TextStyle = ...): 
+Unit
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/components/ItemCard.kt:102:
+29 None of the following candidates is applicable:
+fun Text(text: AnnotatedString, modifier: Modifier = ..., 
+color: Color = ..., fontSize: TextUnit = ..., fontStyle: 
+FontStyle? = ..., fontWeight: FontWeight? = ..., fontFamily: 
+FontFamily? = ..., letterSpacing: TextUnit = ..., 
+textDecoration: TextDecoration? = ..., textAlign: TextAlign? = 
+..., lineHeight: TextUnit = ..., overflow: TextOverflow = ..., 
+softWrap: Boolean = ..., maxLines: Int = ..., minLines: Int = 
+..., inlineContent: Map<String, InlineTextContent> = ..., 
+onTextLayout: (TextLayoutResult) -> Unit = ..., style: 
+TextStyle = ...): Unit
+fun Text(text: String, modifier: Modifier = ..., color: Color = 
+..., fontSize: TextUnit = ..., fontStyle: FontStyle? = ..., 
+fontWeight: FontWeight? = ..., fontFamily: FontFamily? = ..., 
+letterSpacing: TextUnit = ..., textDecoration: TextDecoration? 
+= ..., textAlign: TextAlign? = ..., lineHeight: TextUnit = ..., 
+overflow: TextOverflow = ..., softWrap: Boolean = ..., 
+maxLines: Int = ..., minLines: Int = ..., onTextLayout: 
+((TextLayoutResult) -> Unit)? = ..., style: TextStyle = ...): 
+Unit
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/admin/AdminScreen.k
+t:62:41 None of the following candidates is applicable:
+fun Text(text: AnnotatedString, modifier: Modifier = ..., 
+color: Color = ..., fontSize: TextUnit = ..., fontStyle: 
+FontStyle? = ..., fontWeight: FontWeight? = ..., fontFamily: 
+FontFamily? = ..., letterSpacing: TextUnit = ..., 
+textDecoration: TextDecoration? = ..., textAlign: TextAlign? = 
+..., lineHeight: TextUnit = ..., overflow: TextOverflow = ..., 
+softWrap: Boolean = ..., maxLines: Int = ..., minLines: Int = 
+..., inlineContent: Map<String, InlineTextContent> = ..., 
+onTextLayout: (TextLayoutResult) -> Unit = ..., style: 
+TextStyle = ...): Unit
+fun Text(text: String, modifier: Modifier = ..., color: Color = 
+..., fontSize: TextUnit = ..., fontStyle: FontStyle? = ..., 
+fontWeight: FontWeight? = ..., fontFamily: FontFamily? = ..., 
+letterSpacing: TextUnit = ..., textDecoration: TextDecoration? 
+= ..., textAlign: TextAlign? = ..., lineHeight: TextUnit = ..., 
+overflow: TextOverflow = ..., softWrap: Boolean = ..., 
+maxLines: Int = ..., minLines: Int = ..., onTextLayout: 
+((TextLayoutResult) -> Unit)? = ..., style: TextStyle = ...): 
+Unit
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/home/HomeViewModel.
+kt:85:21 Only safe (?.) or non-null asserted (!!.) calls are 
+allowed on a nullable receiver of type 'kotlin.String?'.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/home/HomeViewModel.
+kt:86:27 Only safe (?.) or non-null asserted (!!.) calls are 
+allowed on a nullable receiver of type 'kotlin.String?'.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/home/HomeViewModel.
+kt:87:24 Only safe (?.) or non-null asserted (!!.) calls are 
+allowed on a nullable receiver of type 'kotlin.String?'.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/home/HomeViewModel.
+kt:88:24 Only safe (?.) or non-null asserted (!!.) calls are 
+allowed on a nullable receiver of type 'kotlin.String?'.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/itemdetail/ItemDeta
+ilScreen.kt:67:29 Only safe (?.) or non-null asserted (!!.) 
+calls are allowed on a nullable receiver of type 
+'kotlin.collections.List<kotlin.String>?'.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/itemdetail/ItemDeta
+ilScreen.kt:69:41 Only safe (?.) or non-null asserted (!!.) 
+calls are allowed on a nullable receiver of type 
+'kotlin.collections.List<kotlin.String>?'.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/itemdetail/ItemDeta
+ilScreen.kt:80:25 None of the following candidates is 
+applicable:
+fun Text(text: AnnotatedString, modifier: Modifier = ..., 
+color: Color = ..., fontSize: TextUnit = ..., fontStyle: 
+FontStyle? = ..., fontWeight: FontWeight? = ..., fontFamily: 
+FontFamily? = ..., letterSpacing: TextUnit = ..., 
+textDecoration: TextDecoration? = ..., textAlign: TextAlign? = 
+..., lineHeight: TextUnit = ..., overflow: TextOverflow = ..., 
+softWrap: Boolean = ..., maxLines: Int = ..., minLines: Int = 
+..., inlineContent: Map<String, InlineTextContent> = ..., 
+onTextLayout: (TextLayoutResult) -> Unit = ..., style: 
+TextStyle = ...): Unit
+fun Text(text: String, modifier: Modifier = ..., color: Color = 
+..., fontSize: TextUnit = ..., fontStyle: FontStyle? = ..., 
+fontWeight: FontWeight? = ..., fontFamily: FontFamily? = ..., 
+letterSpacing: TextUnit = ..., textDecoration: TextDecoration? 
+= ..., textAlign: TextAlign? = ..., lineHeight: TextUnit = ..., 
+overflow: TextOverflow = ..., softWrap: Boolean = ..., 
+maxLines: Int = ..., minLines: Int = ..., onTextLayout: 
+((TextLayoutResult) -> Unit)? = ..., style: TextStyle = ...): 
+Unit
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/itemdetail/ItemDeta
+ilScreen.kt:81:64 None of the following candidates is 
+applicable:
+fun Text(text: AnnotatedString, modifier: Modifier = ..., 
+color: Color = ..., fontSize: TextUnit = ..., fontStyle: 
+FontStyle? = ..., fontWeight: FontWeight? = ..., fontFamily: 
+FontFamily? = ..., letterSpacing: TextUnit = ..., 
+textDecoration: TextDecoration? = ..., textAlign: TextAlign? = 
+..., lineHeight: TextUnit = ..., overflow: TextOverflow = ..., 
+softWrap: Boolean = ..., maxLines: Int = ..., minLines: Int = 
+..., inlineContent: Map<String, InlineTextContent> = ..., 
+onTextLayout: (TextLayoutResult) -> Unit = ..., style: 
+TextStyle = ...): Unit
+fun Text(text: String, modifier: Modifier = ..., color: Color = 
+..., fontSize: TextUnit = ..., fontStyle: FontStyle? = ..., 
+fontWeight: FontWeight? = ..., fontFamily: FontFamily? = ..., 
+letterSpacing: TextUnit = ..., textDecoration: TextDecoration? 
+= ..., textAlign: TextAlign? = ..., lineHeight: TextUnit = ..., 
+overflow: TextOverflow = ..., softWrap: Boolean = ..., 
+maxLines: Int = ..., minLines: Int = ..., onTextLayout: 
+((TextLayoutResult) -> Unit)? = ..., style: TextStyle = ...): 
+Unit
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/itemdetail/ItemDeta
+ilScreen.kt:84:21 None of the following candidates is 
+applicable:
+fun Text(text: AnnotatedString, modifier: Modifier = ..., 
+color: Color = ..., fontSize: TextUnit = ..., fontStyle: 
+FontStyle? = ..., fontWeight: FontWeight? = ..., fontFamily: 
+FontFamily? = ..., letterSpacing: TextUnit = ..., 
+textDecoration: TextDecoration? = ..., textAlign: TextAlign? = 
+..., lineHeight: TextUnit = ..., overflow: TextOverflow = ..., 
+softWrap: Boolean = ..., maxLines: Int = ..., minLines: Int = 
+..., inlineContent: Map<String, InlineTextContent> = ..., 
+onTextLayout: (TextLayoutResult) -> Unit = ..., style: 
+TextStyle = ...): Unit
+fun Text(text: String, modifier: Modifier = ..., color: Color = 
+..., fontSize: TextUnit = ..., fontStyle: FontStyle? = ..., 
+fontWeight: FontWeight? = ..., fontFamily: FontFamily? = ..., 
+letterSpacing: TextUnit = ..., textDecoration: TextDecoration? 
+= ..., textAlign: TextAlign? = ..., lineHeight: TextUnit = ..., 
+overflow: TextOverflow = ..., softWrap: Boolean = ..., 
+maxLines: Int = ..., minLines: Int = ..., onTextLayout: 
+((TextLayoutResult) -> Unit)? = ..., style: TextStyle = ...): 
+Unit
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/itemdetail/ItemDeta
+ilScreen.kt:88:67 Argument type mismatch: actual type is 
+'kotlin.String?', but 'kotlin.String' was expected.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/itemdetail/ItemDeta
+ilScreen.kt:89:66 Argument type mismatch: actual type is 
+'kotlin.String?', but 'kotlin.String' was expected.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/itemdetail/ItemDeta
+ilScreen.kt:90:65 Argument type mismatch: actual type is 
+'kotlin.String?', but 'kotlin.String' was expected.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/itemdetail/ItemDeta
+ilScreen.kt:91:66 Argument type mismatch: actual type is 
+'kotlin.String?', but 'kotlin.String' was expected.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/itemdetail/ItemDeta
+ilScreen.kt:98:57 Argument type mismatch: actual type is 
+'kotlin.String?', but '@ParameterName(...) kotlin.String' was 
+expected.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/itemdetail/ItemDeta
+ilScreen.kt:112:68 Only safe (?.) or non-null asserted (!!.) 
+calls are allowed on a nullable receiver of type 
+'kotlin.String?'.
+e: file:///C:/Users/megha/Projects/CampusLostFoundKotlin/app/src
+/main/java/com/campuslostandfound/ui/screens/itemdetail/ItemDeta
+ilViewModel.kt:37:63 Argument type mismatch: actual type is 
+'kotlin.String?', but 'kotlin.String' was expected.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compil
+erRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWor
+kAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 31s
+15 actionable tasks: 6 executed, 9 up-to-date

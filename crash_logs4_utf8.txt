@@ -1,0 +1,7 @@
+--------- beginning of main
+03-18 15:44:16.348 E/SurfaceFlinger(  562): Out of order buffers detected for RequestedLayerState{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#192 parentId=166} producedId=12 frameNumber=88 -> producedId=12 frameNumber=32
+03-18 15:44:16.404 E/SurfaceFlinger(  562): Out of order buffers detected for RequestedLayerState{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#192 parentId=166} producedId=12 frameNumber=88 -> producedId=12 frameNumber=33
+03-18 15:44:16.473 E/SurfaceFlinger(  562): Out of order buffers detected for RequestedLayerState{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#192 parentId=166} producedId=12 frameNumber=88 -> producedId=12 frameNumber=34
+03-18 15:44:17.871 E/ashmem  ( 9099): Pinning is deprecated since Android Q. Please use trim or other methods.
+--------- beginning of system
+03-18 15:44:19.534 E/TaskPersister(  703): File error accessing recents directory (directory doesn't exist?).

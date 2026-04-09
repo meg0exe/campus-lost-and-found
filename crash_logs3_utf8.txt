@@ -1,0 +1,40 @@
+--------- beginning of system
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): Cannot acquire BluetoothActivityEnergyInfo
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): java.util.concurrent.ExecutionException: java.lang.RuntimeException: error: 9
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:372)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2072)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at com.android.server.power.stats.BluetoothPowerStatsCollector.collectBluetoothActivityInfo(BluetoothPowerStatsCollector.java:192)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at com.android.server.power.stats.BluetoothPowerStatsCollector.collectStats(BluetoothPowerStatsCollector.java:155)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at com.android.server.power.stats.PowerStatsCollector.collectAndDeliverStats(PowerStatsCollector.java:176)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at com.android.server.power.stats.PowerStatsCollector$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at android.os.Handler.handleCallback(Handler.java:995)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at android.os.Handler.dispatchMessage(Handler.java:103)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at android.os.Looper.loopOnce(Looper.java:248)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at android.os.Looper.loop(Looper.java:338)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at android.os.HandlerThread.run(HandlerThread.java:85)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): Caused by: java.lang.RuntimeException: error: 9
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at com.android.server.power.stats.BluetoothPowerStatsCollector$1.onBluetoothActivityEnergyInfoError(BluetoothPowerStatsCollector.java:181)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at android.bluetooth.BluetoothAdapter$OnBluetoothActivityEnergyInfoProxy.lambda$onError$2(BluetoothAdapter.java:1059)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at android.bluetooth.BluetoothAdapter$OnBluetoothActivityEnergyInfoProxy$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at android.bluetooth.BluetoothUtils.lambda$executeFromBinder$0(BluetoothUtils.java:343)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at android.bluetooth.BluetoothUtils$$ExternalSyntheticLambda1.run(D8$$SyntheticClass:0)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at com.android.server.SystemServerInitThreadPool$$ExternalSyntheticLambda0.execute(R8$$SyntheticClass:0)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at android.bluetooth.BluetoothUtils.executeFromBinder(BluetoothUtils.java:343)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at android.bluetooth.BluetoothAdapter$OnBluetoothActivityEnergyInfoProxy.onError(BluetoothAdapter.java:1058)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at android.bluetooth.BluetoothAdapter.requestControllerActivityEnergyInfo(BluetoothAdapter.java:2694)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at com.android.server.power.stats.BatteryStatsImpl$BluetoothStatsRetrieverImpl.requestControllerActivityEnergyInfo(BatteryStatsImpl.java:485)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	at com.android.server.power.stats.BluetoothPowerStatsCollector.collectBluetoothActivityInfo(BluetoothPowerStatsCollector.java:170)
+03-18 15:40:27.726 E/BluetoothPowerStatsCollector(  703): 	... 8 more
+--------- beginning of main
+03-18 15:40:28.058 E/FeatureFlagsImplExport( 8821): android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+03-18 15:40:28.111 E/WindowManager(  703): Display reconfigured outside of a transition: Display{#0 state=ON size=1280x2856 ROTATION_0}
+03-18 15:40:28.504 E/SurfaceFlinger(  562): Out of order buffers detected for RequestedLayerState{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#192 parentId=166} producedId=11 frameNumber=88 -> producedId=11 frameNumber=37
+03-18 15:40:28.687 E/SurfaceFlinger(  562): Out of order buffers detected for RequestedLayerState{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#192 parentId=166} producedId=11 frameNumber=88 -> producedId=11 frameNumber=38
+03-18 15:40:28.781 E/SurfaceFlinger(  562): Out of order buffers detected for RequestedLayerState{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#192 parentId=166} producedId=11 frameNumber=88 -> producedId=11 frameNumber=39
+03-18 15:40:29.891 E/RoleControllerServiceImpl(  703): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+03-18 15:40:29.896 E/SmsApplication( 1358): com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+03-18 15:40:29.966 E/RoleControllerServiceImpl(  703): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_DEPENDENCY_INSTALLER
+03-18 15:40:29.972 E/SmsApplication( 1358): com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+03-18 15:40:30.068 E/RoleControllerServiceImpl(  703): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+03-18 15:40:30.787 E/ashmem  ( 8837): Pinning is deprecated since Android Q. Please use trim or other methods.
+03-18 15:40:31.776 E/TaskPersister(  703): File error accessing recents directory (directory doesn't exist?).

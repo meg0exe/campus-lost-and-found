@@ -1,0 +1,58 @@
+--------- beginning of main
+03-18 16:04:01.781 E/NativeTurboSchedManagerJni( 2114): open /dev/metis failed!
+03-18 16:04:01.792 E/CompositionEngine( 1405): [Wallpaper BBQ wrapper#52] Invalid device requested composition type change: Client (1) --> Device (2)
+03-18 16:04:01.795 E/NativeTurboSchedManagerJni( 3422): open /dev/metis failed!
+03-18 16:04:01.795 E/NativeTurboSchedManagerJni( 3422): open /dev/metis failed!
+03-18 16:04:01.796 E/Scheduler( 1405): trackPendingFrame: Invalid present fence
+03-18 16:04:01.796 E/NativeTurboSchedManagerJni( 3422): open /dev/metis failed!
+03-18 16:04:01.796 E/NativeTurboSchedManagerJni( 3422): open /dev/metis failed!
+03-18 16:04:01.799 E/NativeTurboSchedManagerJni( 3422): open /dev/metis failed!
+03-18 16:04:01.810 E/CompositionEngine( 1405): [Wallpaper BBQ wrapper#52] Invalid device requested composition type change: Client (1) --> Device (2)
+03-18 16:04:01.812 E/Scheduler( 1405): trackPendingFrame: Invalid present fence
+03-18 16:04:01.815 E/ActivityManagerWrapper( 3449): get all recent tasks force including 1452
+03-18 16:04:01.817 E/ActivityManagerWrapper( 3449): getRecentTasks: size=2
+03-18 16:04:01.817 E/ActivityManagerWrapper( 3449): getRecentTasks: mainTaskId=1452   userId=0   windowMode=1   baseIntent=Intent { act=null flag=268435456 cmp=ComponentInfo{com.campuslostandfound/com.campuslostandfound.MainActivity} }
+03-18 16:04:01.817 E/ActivityManagerWrapper( 3449): getRecentTasks: mainTaskId=1440   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.android.settings/com.android.settings.MainSettings} }
+03-18 16:04:01.826 E/ActivityManagerWrapper( 3449): get all recent tasks force including 1452
+03-18 16:04:01.826 E/CompositionEngine( 1405): [Wallpaper BBQ wrapper#52] Invalid device requested composition type change: Client (1) --> Device (2)
+03-18 16:04:01.829 E/Scheduler( 1405): trackPendingFrame: Invalid present fence
+03-18 16:04:01.831 E/NativeTurboSchedManagerJni( 2114): open /dev/metis failed!
+03-18 16:04:01.831 E/Zygote  ( 8167): process_name_ptr:8167 com.campuslostandfound
+03-18 16:04:01.832 E/NativeTurboSchedManagerJni( 3422): open /dev/metis failed!
+03-18 16:04:01.833 E/ActivityManagerWrapper( 3449): getRecentTasks: size=2
+03-18 16:04:01.833 E/ActivityManagerWrapper( 3449): getRecentTasks: mainTaskId=1452   userId=0   windowMode=1   baseIntent=Intent { act=null flag=268435456 cmp=ComponentInfo{com.campuslostandfound/com.campuslostandfound.MainActivity} }
+03-18 16:04:01.833 E/ActivityManagerWrapper( 3449): getRecentTasks: mainTaskId=1440   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.android.settings/com.android.settings.MainSettings} }
+03-18 16:04:01.834 E/NativeTurboSchedManagerJni( 3422): open /dev/metis failed!
+03-18 16:04:01.835 E/OpenGLRenderer( 3422): Unable to match the desired swap behavior.
+03-18 16:04:01.842 E/NativeTurboSchedManagerJni( 2114): open /dev/metis failed!
+03-18 16:04:01.842 E/NativeTurboSchedManagerJni( 2114): open /dev/metis failed!
+03-18 16:04:01.843 E/CompositionEngine( 1405): [Wallpaper BBQ wrapper#52] Invalid device requested composition type change: Client (1) --> Device (2)
+03-18 16:04:01.846 E/Scheduler( 1405): trackPendingFrame: Invalid present fence
+03-18 16:04:01.859 E/CompositionEngine( 1405): [Wallpaper BBQ wrapper#52] Invalid device requested composition type change: Client (1) --> Device (2)
+03-18 16:04:01.862 E/Scheduler( 1405): trackPendingFrame: Invalid present fence
+03-18 16:04:01.926 E/CompositionEngine( 1405): [Wallpaper BBQ wrapper#52] Invalid device requested composition type change: Client (1) --> Device (2)
+03-18 16:04:01.929 E/Scheduler( 1405): trackPendingFrame: Invalid present fence
+--------- beginning of system
+03-18 16:04:01.932 E/onWindowDecorRectChanged( 3422): start size:1
+03-18 16:04:01.932 E/onWindowDecorRectChanged( 3422): windowDecorRects: Rect(472, 8 - 608, 101)
+03-18 16:04:01.943 E/CompositionEngine( 1405): [Wallpaper BBQ wrapper#52] Invalid device requested composition type change: Client (1) --> Device (2)
+03-18 16:04:01.946 E/Scheduler( 1405): trackPendingFrame: Invalid present fence
+03-18 16:04:02.537 E/TheatreModeUtils( 6473): supportTheatreModeFeature = false, pkg: com.google.android.youtube
+03-18 16:04:02.537 E/ActivityManagerWrapper( 3449): get all recent tasks force including 1452
+03-18 16:04:02.538 E/TheatreModeUtils( 6473): supportTheatreModeFeature = false, pkg: com.google.android.youtube
+03-18 16:04:02.539 E/ActivityManagerWrapper( 3449): getRecentTasks: size=2
+03-18 16:04:02.539 E/ActivityManagerWrapper( 3449): getRecentTasks: mainTaskId=1452   userId=0   windowMode=1   baseIntent=Intent { act=null flag=268435456 cmp=ComponentInfo{com.campuslostandfound/com.campuslostandfound.MainActivity} }
+03-18 16:04:02.539 E/ActivityManagerWrapper( 3449): getRecentTasks: mainTaskId=1440   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.android.settings/com.android.settings.MainSettings} }
+03-18 16:04:02.543 E/ActivityManagerWrapper( 3449): get all recent tasks force including 1452
+03-18 16:04:02.544 E/ActivityManagerWrapper( 3449): getRecentTasks: size=2
+03-18 16:04:02.545 E/ActivityManagerWrapper( 3449): getRecentTasks: mainTaskId=1452   userId=0   windowMode=1   baseIntent=Intent { act=null flag=268435456 cmp=ComponentInfo{com.campuslostandfound/com.campuslostandfound.MainActivity} }
+03-18 16:04:02.545 E/ActivityManagerWrapper( 3449): getRecentTasks: mainTaskId=1440   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.android.settings/com.android.settings.MainSettings} }
+03-18 16:04:02.559 E/CompositionEngine( 1405): [Wallpaper BBQ wrapper#52] Invalid device requested composition type change: Client (1) --> Device (2)
+03-18 16:04:02.562 E/Scheduler( 1405): trackPendingFrame: Invalid present fence
+03-18 16:04:03.569 E/FramePredict( 8167): registerContentObserver fail
+03-18 16:04:03.592 E/CompositionEngine( 1405): [Wallpaper BBQ wrapper#52] Invalid device requested composition type change: Client (1) --> Device (2)
+03-18 16:04:03.596 E/Scheduler( 1405): trackPendingFrame: Invalid present fence
+03-18 16:04:03.609 E/CompositionEngine( 1405): [Wallpaper BBQ wrapper#52] Invalid device requested composition type change: Client (1) --> Device (2)
+03-18 16:04:03.612 E/Scheduler( 1405): trackPendingFrame: Invalid present fence
+03-18 16:04:04.158 E/msys    ( 7359): E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+03-18 16:04:04.284 E/msys    ( 7359): E[N mns]_OnSystemDNSSuccessCallback(340)=>Cache refresh succeeded with system DNS resolver. IP count: 1

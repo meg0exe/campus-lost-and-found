@@ -1,0 +1,197 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.campuslostandfound"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+12-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:5:5-76
+12-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:5:22-73
+13    <uses-permission
+13-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:6:5-7:38
+14        android:name="android.permission.READ_EXTERNAL_STORAGE"
+14-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:6:22-77
+15        android:maxSdkVersion="32" />
+15-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:7:9-35
+16    <uses-permission android:name="android.permission.CAMERA" />
+16-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:8:5-65
+16-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:8:22-62
+17
+18    <permission
+18-->[androidx.core:core:1.13.1] C:\Users\megha\.gradle\caches\8.9\transforms\68b7036241d1edf04ee333390ffd0f91\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+19        android:name="com.campuslostandfound.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+19-->[androidx.core:core:1.13.1] C:\Users\megha\.gradle\caches\8.9\transforms\68b7036241d1edf04ee333390ffd0f91\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+20        android:protectionLevel="signature" />
+20-->[androidx.core:core:1.13.1] C:\Users\megha\.gradle\caches\8.9\transforms\68b7036241d1edf04ee333390ffd0f91\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+21
+22    <uses-permission android:name="com.campuslostandfound.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+22-->[androidx.core:core:1.13.1] C:\Users\megha\.gradle\caches\8.9\transforms\68b7036241d1edf04ee333390ffd0f91\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+22-->[androidx.core:core:1.13.1] C:\Users\megha\.gradle\caches\8.9\transforms\68b7036241d1edf04ee333390ffd0f91\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+23
+24    <application
+24-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:10:5-31:19
+25        android:name="com.campuslostandfound.CampusApp"
+25-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:11:9-34
+26        android:allowBackup="true"
+26-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:12:9-35
+27        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+27-->[androidx.core:core:1.13.1] C:\Users\megha\.gradle\caches\8.9\transforms\68b7036241d1edf04ee333390ffd0f91\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+28        android:debuggable="true"
+29        android:extractNativeLibs="false"
+30        android:icon="@mipmap/ic_launcher"
+30-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:13:9-43
+31        android:label="@string/app_name"
+31-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:14:9-41
+32        android:roundIcon="@mipmap/ic_launcher_round"
+32-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:15:9-54
+33        android:supportsRtl="true"
+33-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:16:9-35
+34        android:testOnly="true"
+35        android:theme="@style/Theme.CampusLostAndFound"
+35-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:17:9-56
+36        android:usesCleartextTraffic="false" >
+36-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:18:9-45
+37        <activity
+37-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:20:9-29:20
+38            android:name="com.campuslostandfound.MainActivity"
+38-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:21:13-41
+39            android:exported="true"
+39-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:22:13-36
+40            android:theme="@style/Theme.CampusLostAndFound"
+40-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:24:13-60
+41            android:windowSoftInputMode="adjustResize" >
+41-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:23:13-55
+42            <intent-filter>
+42-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:25:13-28:29
+43                <action android:name="android.intent.action.MAIN" />
+43-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:26:17-69
+43-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:26:25-66
+44
+45                <category android:name="android.intent.category.LAUNCHER" />
+45-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:27:17-77
+45-->C:\Users\megha\Projects\CampusLostFoundKotlin\app\src\main\AndroidManifest.xml:27:27-74
+46            </intent-filter>
+47        </activity>
+48
+49        <service
+49-->[androidx.camera:camera-camera2:1.3.1] C:\Users\megha\.gradle\caches\8.9\transforms\64f8625651325d0f8ce1102ecfc88f32\transformed\camera-camera2-1.3.1\AndroidManifest.xml:24:9-33:19
+50            android:name="androidx.camera.core.impl.MetadataHolderService"
+50-->[androidx.camera:camera-camera2:1.3.1] C:\Users\megha\.gradle\caches\8.9\transforms\64f8625651325d0f8ce1102ecfc88f32\transformed\camera-camera2-1.3.1\AndroidManifest.xml:25:13-75
+51            android:enabled="false"
+51-->[androidx.camera:camera-camera2:1.3.1] C:\Users\megha\.gradle\caches\8.9\transforms\64f8625651325d0f8ce1102ecfc88f32\transformed\camera-camera2-1.3.1\AndroidManifest.xml:26:13-36
+52            android:exported="false" >
+52-->[androidx.camera:camera-camera2:1.3.1] C:\Users\megha\.gradle\caches\8.9\transforms\64f8625651325d0f8ce1102ecfc88f32\transformed\camera-camera2-1.3.1\AndroidManifest.xml:27:13-37
+53            <meta-data
+53-->[androidx.camera:camera-camera2:1.3.1] C:\Users\megha\.gradle\caches\8.9\transforms\64f8625651325d0f8ce1102ecfc88f32\transformed\camera-camera2-1.3.1\AndroidManifest.xml:30:13-32:89
+54                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+54-->[androidx.camera:camera-camera2:1.3.1] C:\Users\megha\.gradle\caches\8.9\transforms\64f8625651325d0f8ce1102ecfc88f32\transformed\camera-camera2-1.3.1\AndroidManifest.xml:31:17-103
+55                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+55-->[androidx.camera:camera-camera2:1.3.1] C:\Users\megha\.gradle\caches\8.9\transforms\64f8625651325d0f8ce1102ecfc88f32\transformed\camera-camera2-1.3.1\AndroidManifest.xml:32:17-86
+56        </service>
+57
+58        <provider
+58-->[io.github.jan-tennert.supabase:storage-kt-android-debug:3.2.0] C:\Users\megha\.gradle\caches\8.9\transforms\b8510dd927dc388589b0906f6e9ced4f\transformed\storage-kt-debug\AndroidManifest.xml:9:9-17:20
+59            android:name="androidx.startup.InitializationProvider"
+59-->[io.github.jan-tennert.supabase:storage-kt-android-debug:3.2.0] C:\Users\megha\.gradle\caches\8.9\transforms\b8510dd927dc388589b0906f6e9ced4f\transformed\storage-kt-debug\AndroidManifest.xml:10:13-67
+60            android:authorities="com.campuslostandfound.androidx-startup"
+60-->[io.github.jan-tennert.supabase:storage-kt-android-debug:3.2.0] C:\Users\megha\.gradle\caches\8.9\transforms\b8510dd927dc388589b0906f6e9ced4f\transformed\storage-kt-debug\AndroidManifest.xml:11:13-68
+61            android:exported="false" >
+61-->[io.github.jan-tennert.supabase:storage-kt-android-debug:3.2.0] C:\Users\megha\.gradle\caches\8.9\transforms\b8510dd927dc388589b0906f6e9ced4f\transformed\storage-kt-debug\AndroidManifest.xml:12:13-37
+62            <meta-data
+62-->[io.github.jan-tennert.supabase:storage-kt-android-debug:3.2.0] C:\Users\megha\.gradle\caches\8.9\transforms\b8510dd927dc388589b0906f6e9ced4f\transformed\storage-kt-debug\AndroidManifest.xml:14:13-16:52
+63                android:name="io.github.jan.supabase.storage.SupabaseInitializer"
+63-->[io.github.jan-tennert.supabase:storage-kt-android-debug:3.2.0] C:\Users\megha\.gradle\caches\8.9\transforms\b8510dd927dc388589b0906f6e9ced4f\transformed\storage-kt-debug\AndroidManifest.xml:15:17-82
+64                android:value="androidx.startup" />
+64-->[io.github.jan-tennert.supabase:storage-kt-android-debug:3.2.0] C:\Users\megha\.gradle\caches\8.9\transforms\b8510dd927dc388589b0906f6e9ced4f\transformed\storage-kt-debug\AndroidManifest.xml:16:17-49
+65            <meta-data
+65-->[io.github.jan-tennert.supabase:auth-kt-android-debug:3.2.0] C:\Users\megha\.gradle\caches\8.9\transforms\899c0f7eb5de4380751a75c1ef2e0ee7\transformed\auth-kt-debug\AndroidManifest.xml:14:13-16:52
+66                android:name="io.github.jan.supabase.auth.SupabaseInitializer"
+66-->[io.github.jan-tennert.supabase:auth-kt-android-debug:3.2.0] C:\Users\megha\.gradle\caches\8.9\transforms\899c0f7eb5de4380751a75c1ef2e0ee7\transformed\auth-kt-debug\AndroidManifest.xml:15:17-79
+67                android:value="androidx.startup" />
+67-->[io.github.jan-tennert.supabase:auth-kt-android-debug:3.2.0] C:\Users\megha\.gradle\caches\8.9\transforms\899c0f7eb5de4380751a75c1ef2e0ee7\transformed\auth-kt-debug\AndroidManifest.xml:16:17-49
+68            <meta-data
+68-->[androidx.emoji2:emoji2:1.3.0] C:\Users\megha\.gradle\caches\8.9\transforms\4f6cc8ff9a80b75ef149748806c7f253\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+69-->[androidx.emoji2:emoji2:1.3.0] C:\Users\megha\.gradle\caches\8.9\transforms\4f6cc8ff9a80b75ef149748806c7f253\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+70                android:value="androidx.startup" />
+70-->[androidx.emoji2:emoji2:1.3.0] C:\Users\megha\.gradle\caches\8.9\transforms\4f6cc8ff9a80b75ef149748806c7f253\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+71            <meta-data
+71-->[androidx.lifecycle:lifecycle-process:2.9.1] C:\Users\megha\.gradle\caches\8.9\transforms\c3fde3d4be867135bcf65711e6e05e64\transformed\lifecycle-process-2.9.1\AndroidManifest.xml:29:13-31:52
+72                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+72-->[androidx.lifecycle:lifecycle-process:2.9.1] C:\Users\megha\.gradle\caches\8.9\transforms\c3fde3d4be867135bcf65711e6e05e64\transformed\lifecycle-process-2.9.1\AndroidManifest.xml:30:17-78
+73                android:value="androidx.startup" />
+73-->[androidx.lifecycle:lifecycle-process:2.9.1] C:\Users\megha\.gradle\caches\8.9\transforms\c3fde3d4be867135bcf65711e6e05e64\transformed\lifecycle-process-2.9.1\AndroidManifest.xml:31:17-49
+74            <meta-data
+74-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] C:\Users\megha\.gradle\caches\8.9\transforms\fe211cfa63891b24e3df011f89a8cd50\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:29:13-31:52
+75                android:name="com.russhwolf.settings.SettingsInitializer"
+75-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] C:\Users\megha\.gradle\caches\8.9\transforms\fe211cfa63891b24e3df011f89a8cd50\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:30:17-74
+76                android:value="androidx.startup" />
+76-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] C:\Users\megha\.gradle\caches\8.9\transforms\fe211cfa63891b24e3df011f89a8cd50\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:31:17-49
+77            <meta-data
+77-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+78                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+78-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+79                android:value="androidx.startup" />
+79-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+80        </provider>
+81
+82        <activity
+82-->[androidx.compose.ui:ui-test-manifest:1.7.8] C:\Users\megha\.gradle\caches\8.9\transforms\6ed770ab8319790433e4b8d907a33d8b\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:23:9-25:39
+83            android:name="androidx.activity.ComponentActivity"
+83-->[androidx.compose.ui:ui-test-manifest:1.7.8] C:\Users\megha\.gradle\caches\8.9\transforms\6ed770ab8319790433e4b8d907a33d8b\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:24:13-63
+84            android:exported="true" />
+84-->[androidx.compose.ui:ui-test-manifest:1.7.8] C:\Users\megha\.gradle\caches\8.9\transforms\6ed770ab8319790433e4b8d907a33d8b\transformed\ui-test-manifest-1.7.8\AndroidManifest.xml:25:13-36
+85        <activity
+85-->[androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\megha\.gradle\caches\8.9\transforms\71ff7cdc9cf206f83067e547834897a4\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+86            android:name="androidx.compose.ui.tooling.PreviewActivity"
+86-->[androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\megha\.gradle\caches\8.9\transforms\71ff7cdc9cf206f83067e547834897a4\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+87            android:exported="true" />
+87-->[androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\megha\.gradle\caches\8.9\transforms\71ff7cdc9cf206f83067e547834897a4\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+88
+89        <receiver
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+90            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+91            android:directBootAware="false"
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+92            android:enabled="true"
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+93            android:exported="true"
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+94            android:permission="android.permission.DUMP" >
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+95            <intent-filter>
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+96                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+97            </intent-filter>
+98            <intent-filter>
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+99                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+100            </intent-filter>
+101            <intent-filter>
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+102                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+102-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+102-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+103            </intent-filter>
+104            <intent-filter>
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+105                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+105-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+105-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\megha\.gradle\caches\8.9\transforms\a91efcc6f7311a1b2cfdf6a623f19a79\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+106            </intent-filter>
+107        </receiver>
+108    </application>
+109
+110</manifest>
